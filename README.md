@@ -91,21 +91,6 @@ Working on beginner-friendly AI and Data Science projects involving:
 * Canva
 * Figma
 
----
-
-# 📊 GitHub Stats
-
-You can add these GitHub stat cards later:
-
-```md
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
-```
-
-```md
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
-```
-
----
 
 # 🌟 Future Goals
 
